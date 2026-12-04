@@ -1,0 +1,50 @@
+/* ================================================== *
+ *  ブラウザの標準スタイルを取り除く
+ * ================================================== */
+
+*,
+*::before, *::after {
+  box-sizing: border-box;
+}
+
+body,
+h1,
+p,
+dd {
+  margin:  0;
+}
+
+ul {
+  margin:  0;
+  padding: 0;
+}
+
+ul {
+  list-style: none;
+}
+
+a {
+  color:           inherit;
+  text-decoration: none;
+}
+
+img {
+  display:   block;
+  max-width: 100%;
+  height:    auto;
+}
+
+
+
+/* =========================
+  その他
+========================= */
+figure {
+  margin:  0;
+}
+
+video {
+  display:   block;
+  max-width: 100%;
+  height:    auto;
+}
