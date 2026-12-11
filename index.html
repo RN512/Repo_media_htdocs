@@ -3,25 +3,30 @@
 
   <head>
 
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
     <link rel="icon" href="./assets/images/favicon.ico">
+
+
     <title>Sneakers</title>
-    <meta name="description" content="Sneakers のサイト説明">
+    <meta name="description" content="テキストテキストテキストテキストテキストテキストテキスト">
 
     <!-- CSS -->
     <link rel="stylesheet" href="./assets/styles/reset.css">
     <link rel="stylesheet" href="./assets/styles/layout.css">
-    <!-- JavaScript -->
-    <script src="./assets/scripts/libs/jquery-4.0.0.min.js" defer></script>
+    <link rel="stylesheet" href="./assets/styles/slick.css">
+
+    <!-- Script -->
+    <script src="./assets/scripts/libs/jquery-v3.min.js"></script>
+    <script src="./assets/scripts/libs/slick.min.js"></script>
+    <script src="./assets/scripts/main.js"></script>
 
   </head>
 
 
   <body>
 
-    <header>
+    <header id="header">
 
       <h1>
         <a href="https://code-jump.com/demo/html/media/">
@@ -29,13 +34,8 @@
         </a>
       </h1>
 
+      <div id="overlay"></div>
       <nav>
-
-        <div class="toggle_btn">
-          <span></span>
-          <span></span>
-          <span></span>
-        </div>
 
         <ul>
           <li><a href="#pickup">PICK UP</a></li>
@@ -51,6 +51,12 @@
 
       </nav>
 
+      <div class="toggle_btn">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+
     </header>
 
 
@@ -60,173 +66,157 @@
         <source src="./assets/images/video.mp4" type="video/mp4">
       </video>
 
-      <section id="pickup" class="theme-group">
+
+      <section id="pickup">
 
         <h2>PICK UP</h2>
 
-        <ul>
-
-          <li>
-            <img src="./assets/images/pickups/pickup_01.jpg" alt="ナイキ Lifestyle">
-          </li>
-
-          <li>
-            <img src="./assets/images/pickups/pickup_02.jpg" alt="ナイキ Colorful Retro">
-          </li>
-
-          <li>
-            <img src="./assets/images/pickups/pickup_03.jpg" alt="ナイキ Classic Collection">
-          </li>
-
-          <li>
-            <img src="./assets/images/pickups/pickup_04.jpg" alt="ナイキ Orange Accent">
-          </li>
-
-          <li>
-            <img src="./assets/images/pickups/pickup_05.jpg" alt="ナイキ Red Leather">
-          </li>
-
-          <li>
-            <img src="./assets/images/pickups/pickup_06.jpg" alt="ナイキ YB Sports">
-          </li>
-
-          <li>
-            <img src="./assets/images/pickups/pickup_07.jpg" alt="ナイキ American Flag High-Top">
-          </li>
-
-          <li>
-            <img src="./assets/images/pickups/pickup_08.jpg" alt="ナイキ White Sneakers">
-          </li>
-
-          <li>
-            <img src="./assets/images/pickups/pickup_09.jpg" alt="ナイキ White Classic">
-          </li>
-
+        <ul class="pickup-slider">
+          <li><img src="./assets/images/pickups/pickup_01.jpg" alt="ピックアップ 1 テキストテキスト"></li>
+          <li><img src="./assets/images/pickups/pickup_02.jpg" alt="ピックアップ 2 テキストテキスト"></li>
+          <li><img src="./assets/images/pickups/pickup_03.jpg" alt="ピックアップ 3 テキストテキスト"></li>
+          <li><img src="./assets/images/pickups/pickup_04.jpg" alt="ピックアップ 4 テキストテキスト"></li>
+          <li><img src="./assets/images/pickups/pickup_05.jpg" alt="ピックアップ 5 テキストテキスト"></li>
+          <li><img src="./assets/images/pickups/pickup_06.jpg" alt="ピックアップ 6 テキストテキスト"></li>
+          <li><img src="./assets/images/pickups/pickup_07.jpg" alt="ピックアップ 7 テキストテキスト"></li>
+          <li><img src="./assets/images/pickups/pickup_08.jpg" alt="ピックアップ 8 テキストテキスト"></li>
+          <li><img src="./assets/images/pickups/pickup_09.jpg" alt="ピックアップ 9 テキストテキスト"></li>
         </ul>
 
       </section>
 
-
       <section id="feature">
+
         <h2>FEATURE</h2>
 
-        <article class="self-contained">
-          <figure>
-            <img src="./assets/images/features/feature_01.jpg" alt="ナイキ Classic">
-          </figure>
+        <div class="self-contained">
 
-          <p>category</p>
-          <p>テキストテキストテキストテキストテキストテキストテキストテキスト</p>
-          <time datetime="XXXX-XX-XX">XXXX.XX.XX</time>
-        </article>
+          <article>
+            <figure>
+              <img class="fadein" src="./assets/images/features/feature_01.jpg" alt="">
+            </figure>
 
-        <article>
-          <figure>
-            <img src="./assets/images/features/feature_02.jpg" alt="ナイキ Orange Trail">
-          </figure>
-          <p>category</p>
-          <p>テキストテキストテキストテキストテキストテキストテキストテキスト</p>
-          <time datetime="XXXX-XX-XX">XXXX.XX.XX</time>
-        </article>
+            <p>category</p>
+            <p>テキストテキストテキストテキストテキストテキストテキストテキスト</p>
+            <time datetime="XXXX-XX-XX">XXXX.XX.XX</time>
+          </article>
 
-        <article>
-          <figure>
-            <img src="./assets/images/features/feature_03.jpg" alt="ナイキ Green Retro">
-          </figure>
-          <p>category</p>
-          <p>テキストテキストテキストテキストテキストテキストテキストテキスト</p>
-          <time datetime="XXXX-XX-XX">XXXX.XX.XX</time>
-        </article>
+          <article>
+            <figure>
+              <img class="fadein" src="./assets/images/features/feature_02.jpg" alt="">
+            </figure>
+            <p>category</p>
+            <p>テキストテキストテキストテキストテキストテキストテキストテキスト</p>
+            <time datetime="XXXX-XX-XX">XXXX.XX.XX</time>
+          </article>
 
-        <article>
-          <figure>
-            <img src="./assets/images/features/feature_04.jpg" alt="ナイキ Pink Gray">
-          </figure>
-          <p>category</p>
-          <p>テキストテキストテキストテキストテキストテキストテキストテキスト</p>
-          <time datetime="XXXX-XX-XX">XXXX.XX.XX</time>
-        </article>
+          <article>
+            <figure>
+              <img class="fadein" src="./assets/images/features/feature_03.jpg" alt="">
+            </figure>
+            <p>category</p>
+            <p>テキストテキストテキストテキストテキストテキストテキストテキスト</p>
+            <time datetime="XXXX-XX-XX">XXXX.XX.XX</time>
+          </article>
 
-        <article>
-          <figure>
-            <img src="./assets/images/features/feature_05.jpg" alt="ナイキ Olive High-Top">
-          </figure>
-          <p>category</p>
-          <p>テキストテキストテキストテキストテキストテキストテキストテキスト</p>
-          <time datetime="XXXX-XX-XX">XXXX.XX.XX</time>
-        </article>
+          <article>
+            <figure>
+              <img class="fadein" src="./assets/images/features/feature_04.jpg" alt="">
+            </figure>
+            <p>category</p>
+            <p>テキストテキストテキストテキストテキストテキストテキストテキスト</p>
+            <time datetime="XXXX-XX-XX">XXXX.XX.XX</time>
+          </article>
 
-        <article>
-          <figure>
-            <img src="./assets/images/features/feature_06.jpg" alt="ナイキ Canvas">
-          </figure>
-          <p>category</p>
-          <p>テキストテキストテキストテキストテキストテキストテキストテキスト</p>
-          <time datetime="XXXX-XX-XX">XXXX.XX.XX</time>
-        </article>
+          <article>
+            <figure>
+              <img class="fadein" src="./assets/images/features/feature_05.jpg" alt="">
+            </figure>
+            <p>category</p>
+            <p>テキストテキストテキストテキストテキストテキストテキストテキスト</p>
+            <time datetime="XXXX-XX-XX">XXXX.XX.XX</time>
+          </article>
 
-        <article>
-          <figure>
-            <img src="./assets/images/features/feature_07.jpg" alt="ナイキ Black Neon">
-          </figure>
-          <p>category</p>
-          <p>テキストテキストテキストテキストテキストテキストテキストテキスト</p>
-          <time datetime="XXXX-XX-XX">XXXX.XX.XX</time>
-        </article>
+          <article>
+            <figure>
+              <img class="fadein" src="./assets/images/features/feature_06.jpg" alt="">
+            </figure>
+            <p>category</p>
+            <p>テキストテキストテキストテキストテキストテキストテキストテキスト</p>
+            <time datetime="XXXX-XX-XX">XXXX.XX.XX</time>
+          </article>
 
-        <article>
-          <figure>
-            <img src="./assets/images/features/feature_08.jpg" alt="ナイキ White High-Top">
-          </figure>
-          <p>category</p>
-          <p>テキストテキストテキストテキストテキストテキストテキストテキスト</p>
-          <time datetime="XXXX-XX-XX">XXXX.XX.XX</time>
-        </article>
+          <article>
+            <figure>
+              <img class="fadein" src="./assets/images/features/feature_07.jpg" alt="">
+            </figure>
+            <p>category</p>
+            <p>テキストテキストテキストテキストテキストテキストテキストテキスト</p>
+            <time datetime="XXXX-XX-XX">XXXX.XX.XX</time>
+          </article>
 
-        <article>
-          <figure>
-            <img src="./assets/images/features/feature_09.jpg" alt="ナイキ Black Leather">
-          </figure>
-          <p>category</p>
-          <p>テキストテキストテキストテキストテキストテキストテキストテキスト</p>
-          <time datetime="XXXX-XX-XX">XXXX.XX.XX</time>
-        </article>
+          <article>
+            <figure>
+              <img class="fadein" src="./assets/images/features/feature_08.jpg" alt="">
+            </figure>
+            <p>category</p>
+            <p>テキストテキストテキストテキストテキストテキストテキストテキスト</p>
+            <time datetime="XXXX-XX-XX">XXXX.XX.XX</time>
+          </article>
+
+          <article>
+            <figure>
+              <img class="fadein" src="./assets/images/features/feature_09.jpg" alt="">
+            </figure>
+            <p>category</p>
+            <p>テキストテキストテキストテキストテキストテキストテキストテキスト</p>
+            <time datetime="XXXX-XX-XX">XXXX.XX.XX</time>
+          </article>
+
+        </div>
 
       </section>
 
       <section id="contact">
+
         <h2>CONTACT</h2>
 
-        <p>テキストテキストテキスト</p>
-        <p>
-          テキストテキストテキストテキストテキストテキストテキストテキストテキスト
-          テキストテキストテキストテキストテキストテキストテキストテキストテキスト
-          テキストテキストテキストテキストテキストテキストテキストテキストテキスト
-        </p>
-        <p>
-          テキストテキストテキストテキストテキストテキストテキストテキストテキスト
-          テキストテキストテキストテキストテキストテキストテキストテキストテキスト
-          テキストテキストテキストテキストテキストテキストテキストテキストテキスト
-        </p>
+        <div class="outer">
 
-        <form action="#" method="post">
+          <div>
+            <p>テキストテキストテキスト</p>
+            <p>
+              テキストテキストテキストテキストテキストテキストテキストテキストテキスト
+              テキストテキストテキストテキストテキストテキストテキストテキストテキスト
+              テキストテキストテキストテキストテキストテキストテキストテキストテキスト
+            </p>
+            <p>
+              テキストテキストテキストテキストテキストテキストテキストテキストテキスト
+              テキストテキストテキストテキストテキストテキストテキストテキストテキスト
+              テキストテキストテキストテキストテキストテキストテキストテキストテキスト
+            </p>
+          </div>
 
-          <dl>
+          <div>
+            <form action="#" method="post">
 
-            <dt><label for="name">Name:</label></dt>
-            <dd><input type="text" id="name" name="your-name"></dd>
+              <dl>
+                <dt><label for="name">Name:</label></dt>
+                <dd><input type="text" id="name" name="your-name"></dd>
 
-            <dt><label for="email">Mail:</label></dt>
-            <dd><input type="email" id="email" name="your-email"></dd>
+                <dt><label for="email">Mail:</label></dt>
+                <dd><input type="email" id="email" name="your-email"></dd>
 
-            <dt><label for="message">Message:</label></dt>
-            <dd><textarea id="message" name="your-message"></textarea></dd>
+                <dt><label for="message">Message:</label></dt>
+                <dd><textarea id="message" name="your-message"></textarea></dd>
+              </dl>
 
-          </dl>
+              <button type="submit">SEND</button>
 
-          <button type="submit">SEND</button>
+            </form>
+          </div>
 
-        </form>
+        </div>
 
       </section>
 

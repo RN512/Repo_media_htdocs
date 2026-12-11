@@ -2,22 +2,240 @@
   共通
 ========================= */
 html {
-  font-size: 100%;
-
   scroll-behavior: smooth;
+}
+body {
+  color:       rgba(18, 18, 18, 1.0);
+  font-size:   0.9rem;
+  line-height: 1.7;
+}
+
+/* 重なり順 */
+header {
+  z-index: 10;
+}
+#overlay {
+  z-index: 15;
+}
+nav {
+  z-index: 20;
+}
+.toggle_btn {
+  z-index: 20;
 }
 
 
 /* =========================
   <header></header>
 ========================= */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  position: fixed;
+  width: 100%;
+  
+  padding: 20px 40px;
+
+  background: rgba(255, 255, 255, 1.0);
+}
+  /* <nav></nav> */
+  nav {
+    position: fixed; top: 0; bottom: 0; left: -300px;
+    width: 300px;
+    padding: 60px 25px;
+
+    color: rgba(255, 255, 255, 1.0);
+
+    background: rgba(18, 18, 18, 1.0);
+
+    overflow-x: hidden;
+    overflow-y: auto;
+
+    opacity: 0;
+    transition: all 0.5s;
+  }
+  .toggle_btn {
+    position: fixed; top: 25px; right: 45px;
+    width: 30px; height: 30px;
+
+    transition: all .5s;
+
+    cursor: pointer;
+  }
+    .toggle_btn span {
+      display: block;
+      position: absolute; left: 0;
+      width: 30px; height: 2px;
+
+      background: rgba(51, 51, 51, 1.0);
+      border-radius: 4px;
+
+      transition: all 0.5s;
+    }
+    .toggle_btn span:nth-child(1) { top:    4px;}
+    .toggle_btn span:nth-child(2) { top:   14px;}
+    .toggle_btn span:nth-child(3) { bottom: 4px;}
+
+    /* メニューを開いた時のボタンの動作 */
+    .open .toggle_btn span {
+      background: rgba(255, 255, 255, 1.0);
+    }
+    .open .toggle_btn span:nth-child(1) {
+      transform: translateY(10px) rotate(-315deg);
+    }
+    .open .toggle_btn span:nth-child(2) {
+      opacity: 0;
+    }
+    .open .toggle_btn span:nth-child(3) {
+      transform: translateY(-10px) rotate(315deg);
+    }
+    /* メニューを開いた時のオーバーレイ */
+    #overlay { display: none; }
+    .open #overlay {
+      display: block;
+      position: fixed; top: 0; left: 0;
+      width: 100%; height: 100%;
+
+      background: rgba(0, 0, 0, 1.0);
+      opacity: 0.8;
+
+      cursor: pointer;
+    }
+    /* ボタンを押下した時のナビゲーション */
+    .open nav {
+      left: 0;
+      opacity: 1.0;
+    }
 
 
 /* =========================
   <main></main>
 ========================= */
+#main {
+  padding-top: 80px;
+}
+
+section h2 {
+  font-size: 2.25rem;
+  text-align: center;
+
+  margin-bottom: 30px;
+}
+
+/*
+  PICK UP
+*/
+#pickup {
+  width: 100%;
+  padding: 100px 0 50px 0;
+}
+#pickup .slick-area li {
+  padding: 0 30px;
+}
+
+#pickup {
+  width: 100%;
+  padding: 100px 0 50px;
+}
+
+#pickup .pickup-slider {
+  font-size: 0;
+}
+
+#pickup .pickup-slider li {
+  padding: 0 30px;
+}
+
+/*
+  FEATURE
+*/
+#feature {
+  max-width: 1240px;
+  margin:    -50px auto 10px auto;
+  padding:   100px 16px 50px 16px;
+}
+.self-contained {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 26px;
+}
+
+.self-contained article {
+  box-shadow: 0 0 8px 4px rgba(204, 204, 204, 1.0);
+}
+
+.fadein {
+  opacity: 0;
+  transform: translateY(20px);
+  transition: all 1s;
+}
+
+/*
+  CONTACT
+*/
+#contact {
+  color: rgba(255, 255, 255, 1.0);
+
+  background: rgba(18, 18, 18, 1.0);
+
+  padding: 50px 0;
+}
+
+  .outer {
+    max-width: 1240px;
+
+    display: flex;
+
+    margin: 0 auto;
+    padding: 0 16px;
+
+    gap: 100px;
+  }
+    .outer > div {
+      display: flex;
+      flex-direction:  column;
+      justify-content: center;
+      flex: 1;
+    }
+      /* フォーム */
+      #contact input,
+      #contact textarea {
+        width: 100%;
+        background-color: rgba(255, 255, 255, 1.0);
+        margin-bottom: 20px;
+        padding: 10px;
+      }
 
 
 /* =========================
   <footer></footer>
 ========================= */
+footer {
+  color: rgba(255, 255, 255, 1.0);
+
+  font-size: 0.9rem;
+  text-align: center;
+
+  background: rgba(18, 18, 18, 1.0);
+
+  padding: 10px;
+}
+
+
+
+/* ========================= ========================= *
+  メディアクエリ (タブレット・スマホで切り替える)
+ * ========================= ========================= */
+@media (max-width: 768px) {
+
+  header {
+    padding: 20px 16px;
+  }
+
+  .outer {
+    display: block;
+  }
+
+}
