@@ -1,0 +1,103 @@
+/* ================================================== *
+ *  細部
+ * ================================================== */
+
+/* =========================
+  <header></header>
+    <nav></nav>
+========================= */
+nav > ul:first-child {
+  margin-bottom: 60px;
+  border-top: solid 1px rgba(255, 255, 255, 1.0);
+}
+  nav > ul:first-child li {
+    padding: 20px 0;
+
+    border-bottom: solid 1px rgba(255, 255, 255, 1.0);
+  }
+  nav > ul:last-child li {
+    padding: 5px 0;
+  }
+
+
+/* =========================
+  <main></main>
+========================= */
+/*
+  FEATURE
+*/
+#feature article div {
+  padding: 30px;
+}
+  #feature article p:first-of-type {
+    font-size:     0.75rem;
+    margin-bottom: 20px;
+  }
+  #feature article p:nth-of-type(2) {
+    font-weight: bold;
+    margin-bottom: 20px;
+  }
+  #feature article div time {
+    display: block;
+    font-size: 0.75rem;
+    text-align: right;
+  }
+
+/*
+  CONTACT
+*/
+#contact p {
+  margin-bottom: 30px;
+}
+
+/* フォーム */
+#contact input,
+#contact textarea {
+  width: 100%;
+
+  margin-bottom: 20px;
+  padding: 10px;
+
+  background: rgba(255, 255, 255, 1.0);
+  border: none;
+}
+#contact textarea {
+  height: 64px;
+}
+#contact .button input {
+  width: 200px; height: 55px;
+  color: rgba(255, 255, 255, 1.0);
+
+  font-size: 0.9rem;
+
+  margin-bottom: 0;
+  padding: 12px 0;
+
+  background: rgba(18, 18, 18, 1.0);
+  border: solid 1px rgba(255, 255, 255, 1.0);
+
+  cursor: pointer;
+}
+
+
+
+/* ========================= ========================= *
+  メディアクエリ (タブレット・スマホで切り替える)
+ * ========================= ========================= */
+@media (max-width: 600px) {
+
+  /*
+    FEATURE
+  */
+  #feature article div {
+    padding: 16px;
+  }
+
+  /*
+    CONTACT
+  */
+  #contact .button input {
+    width: 100%;
+  }
+
+}
